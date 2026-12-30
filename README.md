@@ -3,6 +3,10 @@
 
 [![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/2d993a65-ef5d-45ae-b6ee-10e125c2c6c3)](https://www.boot.dev/certificates/2d993a65-ef5d-45ae-b6ee-10e125c2c6c3)
 
+<a href="https://www.boot.dev/certificates/0402b1f2-6094-422a-aa72-f26ca88c838e">
+  <img src="https://api.boot.dev/v1/static/certificate/0402b1f2-6094-422a-aa72-f26ca88c838e" alt="Boot.dev Learn Linux certificate" width="450" />
+</a>
+
 
 <!--
 **paulsheets/paulsheets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
